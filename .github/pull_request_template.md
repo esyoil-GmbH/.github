@@ -1,6 +1,6 @@
 ## Summary
 
-<!-- 1-3 sentences: what changed and why. Link the PBI. Add one sentence only for what was not tested or was tested only by hand. -->
+<!-- 1-3 sentences: what changed and why. Link the PBI. One sentence for a pull request in another repository that must merge or deploy first. One sentence for what was not tested or is still open. -->
 
 ## Risks / Reviewer attention
 
@@ -10,5 +10,12 @@
 <summary>Decisions the code does not explain</summary>
 
 <!-- Each decision with its reason: an accepted risk, a deliberate omission, a rejected alternative. Also the behavior in another repository that this change depends on. Delete this block when there is no decision. -->
+
+</details>
+
+<details>
+<summary>How it was tested</summary>
+
+<!-- Only what the checks of the pull request do not show: manual checks with their result, measurements, runs against staging. Delete this block when there is nothing to add. -->
 
 </details>
